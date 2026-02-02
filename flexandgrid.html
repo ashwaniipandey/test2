@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        .flex2{
+            background-color: yellow;
+            padding: 35px;
+            color: black;
+            
+
+        }
+        .flex1{
+            background-color: tomato;
+            padding: 40px;
+
+        }
+        .flex3{
+            background-color:red;
+            padding: 40px;
+            color: black;
+
+        }
+
+        .container{
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            height: 150px;
+            /* flex-direction:col; */
+
+        }
+
+.g1{
+    background-color: blueviolet;
+    text-align: center;
+}
+.grid{
+    display: grid;
+    /* grid-template-columns: repeat(3,1fr); */
+    grid-template-columns: 1fr 2fr;
+    column-gap: 10px;
+    row-gap: 10px;
+    background-color: whitesmoke;
+    padding: 10px;
+    grid-template-rows: 1fr 1fr;
+}
+.g2{
+    background-color: red;
+    text-align: center;
+}
+.g3{
+    background-color: olivedrab;
+    text-align: center;
+}
+.g4{
+    background-color:brown;
+    text-align: center;
+}
+.g5{
+    background-color: burlywood;
+    text-align: center;
+}
+.g6{
+    background-color:pink;
+    text-align: center;
+}
+h1{
+    text-align: center;
+    motion:reverse;
+}
+
+
+
+
+
+
+
+
+
+    </style>
+</head>
+<body>
+    <h1>Flex</h1>
+    <div class="container">
+        <div class="flex1">1</div>
+         <div class="flex2"> 2</div>
+          <div class="flex3">3</div>
+    </div>
+
+
+
+    <div class="grid">
+        <div class="g1">1</div>
+            <div class="g2">2</div>
+            <div class="g3">3</div>
+            <div class="g4">4</div>
+            <div class="g5">5</div>
+            <div class="g6">6</div>
+            <!-- <div class="g7">7</div> -->
+    </div>
+
+</body>
+</html>

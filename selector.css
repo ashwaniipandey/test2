@@ -1,0 +1,43 @@
+body{
+    background-color: lightgray;
+    display:flex;
+    justify-content:center;
+    align-items: center;
+    height:100vh;
+}
+.container{
+    display:flex;
+    max-width:1000px;
+    justify-content:  space-between;
+    align-items: center;
+
+}
+.left{
+    width:50%
+}
+.logo{
+    color:blue;
+    font-size: 48px;
+    font-weight: bold;
+}
+.right{
+font-size: ;
+width:40%;
+
+}
+.tagline{
+    font-size: 24px;
+    color:black;
+    margin-top: 10px;
+
+}
+.loginbox{
+    background-color: aliceblue;
+    padding: 20px;
+    border-radius: 8px;
+}
+.login input{
+    width:autopadding:automargin:autoborder-radius:
+    
+}
+

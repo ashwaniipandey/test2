@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>responsive design</title>
+    <style>
+        /* : default size desktop */
+    .main{
+        font-size:80px;
+        padding:30px;
+        color:blueviolet;
+        background-color: rgba(0, 0, 255, 0.234);
+
+    }
+    /* mobile devices */
+    @media(max-width:600px){
+        .main{
+            padding: 50px;
+            background-color: brown;
+            font-size: 25px;
+            color: chocolate;
+
+        }
+    }
+    /* tablet device */
+    @media(min-width:601px) and (max-width:1024px){
+        .main{
+            background-color: coral;
+            color:darkgreen;
+            font-size: 30px;
+        }
+    }
+    </style>
+</head>
+<body>
+    <h1>Responsive Design </h1>
+
+<div class="main">
+    check for responsive design<br>
+    check for color change 
+
+</div>
+
+
+
+
+
+
+</body>
+</html>
